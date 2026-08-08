@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "alpharust-app",
+  "description": "AlphaRust 前端（H5）",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}

@@ -1,0 +1,15 @@
+[package]
+name = "alpha-data"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+alpha-core = { path = "../alpha-core" }
+parquet = "59"
+arrow = "59"
+csv = "1.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls"] }

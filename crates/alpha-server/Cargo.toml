@@ -1,0 +1,26 @@
+[package]
+name = "alpha-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AlphaRust Web API（axum）：训练/回测/实时/策略/设置，托管 Taro H5 构建产物"
+
+[[bin]]
+name = "alpha-server"
+path = "src/main.rs"
+
+[dependencies]
+alpha-core = { path = "../alpha-core" }
+alpha-data = { path = "../alpha-data" }
+axum = "0.8"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time", "net", "sync"] }
+tower-http = { version = "0.6", features = ["cors", "fs"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+clap = { version = "4", features = ["derive", "env"] }
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+tempfile = "3"

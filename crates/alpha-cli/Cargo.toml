@@ -1,0 +1,19 @@
+[package]
+name = "alpha-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "AlphaRust 命令行：train / backtest / signal（对应 train_file.py / run_backtest.py / 实时信号流）"
+
+[[bin]]
+name = "alpha"
+path = "src/main.rs"
+
+[dependencies]
+alpha-core = { path = "../alpha-core" }
+alpha-data = { path = "../alpha-data" }
+clap = { version = "4", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+tempfile = "3"

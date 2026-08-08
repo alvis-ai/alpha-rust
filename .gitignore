@@ -1,0 +1,19 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Node / Taro
+node_modules/
+app/dist/
+.npm
+
+# 本地验证夹具（合成数据、检查点、日志，体积大且可再生）
+/e2e
+/e2e-fix
+
+# 系统/编辑器
+.DS_Store
+*.log
+.idea/
+.vscode/
+app/.swc/
